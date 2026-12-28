@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">❌ Making mistakes since 2003<br><br>🎯 Goals: Get a job and get rich 🎲</p>
+<p align="left">❌ audentes fortuna iuvat <br><br>🎯 Goal: Be rich 🎲</p>
 
 
 <h3 align="left">Socials</h3>
