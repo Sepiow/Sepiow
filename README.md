@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">❌ audentes fortuna iuvat <br><br>🎯 Goal: Be rich 🎲</p>
+<p align="left">🌿 audentes fortuna iuvat <br><br>🎯 Goal: Be rich 🎲</p>
 
 
 <h3 align="left">Socials</h3>
